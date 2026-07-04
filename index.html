@@ -13,101 +13,115 @@
     <div class="logo">
       <img src="images/logo.svg" alt="Fylo Logo">
     </div>
-    <nav class="nav">
+    <nav class="nav" aria-label="Main Navigation">
       <a href="#features">Features</a>
       <a href="#team">Team</a>
       <a href="#signin">Sign In</a>
     </nav>
   </header>
 
-  <section class="hero container">
-    <img src="images/illustration-intro.png" alt="Fylo Intro Illustration" class="hero-img">
-    <h1>All your files in one secure location, accessible anywhere.</h1>
-    <p>Fylo stores all your most important files in one secure location. Access them wherever you need, share and collaborate with friends, family, and co-workers.</p>
-    <button class="btn btn-primary">Get Started</button>
-  </section>
+  <main id="main-content">
+    
+    <section class="hero container" aria-labelledby="hero-heading">
+      <img src="images/illustration-intro.png" alt="Illustration showing collaborative digital files" class="hero-img">
+      <h1 id="hero-heading">All your files in one secure location, accessible anywhere.</h1>
+      <p>Fylo stores all your most important files in one secure location. Access them wherever you need, share and collaborate with friends, family, and co-workers.</p>
+      <button type="button" class="btn btn-primary">Get Started</button>
+    </section>
 
-  <section id="features" class="features grid container">
-    <div class="feature-item">
-      <img src="images/icon-access-anywhere.svg" alt="Access anywhere icon">
-      <h3>Access your files, anywhere</h3>
-      <p>The ability to use a smartphone, tablet, or computer to access your account means your files follow you everywhere.</p>
-    </div>
-    <div class="feature-item">
-      <img src="images/icon-security.svg" alt="Security icon">
-      <h3>Security you can trust</h3>
-      <p>2-factor authentication and user-controlled encryption are just a couple of the security features we allow to help secure your files.</p>
-    </div>
-    <div class="feature-item">
-      <img src="images/icon-collaboration.svg" alt="Collaboration icon">
-      <h3>Real-time collaboration</h3>
-      <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
-    </div>
-    <div class="feature-item">
-      <img src="images/icon-any-file.svg" alt="Any file icon">
-      <h3>Store any type of file</h3>
-      <p>Whether you're sharing holidays photos or work documents, Fylo has you covered allowing for all file types to be securely stored and shared.</p>
-    </div>
-  </section>
+    <section id="features" class="features grid container" aria-labelledby="features-heading">
+      <h2 id="features-heading" class="sr-only">Our Features</h2>
+      
+      <div class="feature-item">
+        <img src="images/icon-access-anywhere.svg" alt="" role="presentation">
+        <h3>Access your files, anywhere</h3>
+        <p>The ability to use a smartphone, tablet, or computer to access your account means your files follow you everywhere.</p>
+      </div>
+      
+      <div class="feature-item">
+        <img src="images/icon-security.svg" alt="" role="presentation">
+        <h3>Security you can trust</h3>
+        <p>2-factor authentication and user-controlled encryption are just a couple of the security features we allow to help secure your files.</p>
+      </div>
+      
+      <div class="feature-item">
+        <img src="images/icon-collaboration.svg" alt="" role="presentation">
+        <h3>Real-time collaboration</h3>
+        <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+      </div>
+      
+      <div class="feature-item">
+        <img src="images/icon-any-file.svg" alt="" role="presentation">
+        <h3>Store any type of file</h3>
+        <p>Whether you're sharing holidays photos or work documents, Fylo has you covered allowing for all file types to be securely stored and shared.</p>
+      </div>
+    </section>
 
-  <section id="team" class="productive container">
-    <div class="productive-img">
-      <img src="images/illustration-stay-productive.png" alt="Stay productive illustration">
-    </div>
-    <div class="productive-text">
-      <h2>Stay productive, wherever you are</h2>
-      <p>Never let location be an issue when accessing your files. Fylo has you covered for all of your file storage needs.</p>
-      <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
-      <a href="#" class="link-action">See how Fylo works <i class="fas fa-arrow-circle-right"></i></a>
-    </div>
-  </section>
+    <section id="team" class="productive container" aria-labelledby="productive-heading">
+      <div class="productive-img">
+        <img src="images/illustration-stay-productive.png" alt="Illustration of teammates working across shared project interfaces">
+      </div>
+      <div class="productive-text">
+        <h2 id="productive-heading">Stay productive, wherever you are</h2>
+        <p>Never let location be an issue when accessing your files. Fylo has you covered for all of your file storage needs.</p>
+        <p>Securely share files and folders with friends, family and colleagues for live collaboration. No email attachments required.</p>
+        <a href="#" class="link-action">See how Fylo works <i class="fas fa-arrow-circle-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
 
-  <section class="testimonials grid container">
-    <div class="testimonial-card">
-      <p class="quote-text">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
-      <div class="profile">
-        <img src="images/profile-1.jpg" alt="Satish Patel">
-        <div>
-          <h4>Satish Patel</h4>
-          <span>Founder & CEO, Huddle</span>
+    <section class="testimonials grid container" aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading" class="sr-only">What our teams say</h2>
+      
+      <div class="testimonial-card">
+        <p class="quote-text">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+        <div class="profile">
+          <img src="images/profile-1.jpg" alt="Satish Patel">
+          <div>
+            <h4>Satish Patel</h4>
+            <span>Founder & CEO, Huddle</span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="testimonial-card">
-      <p class="quote-text">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
-      <div class="profile">
-        <img src="images/profile-2.jpg" alt="Bruce McKenzie">
-        <div>
-          <h4>Bruce McKenzie</h4>
-          <span>Founder & CEO, Huddle</span>
+      
+      <div class="testimonial-card">
+        <p class="quote-text">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oil collaboration machine.</p>
+        <div class="profile">
+          <img src="images/profile-2.jpg" alt="Bruce McKenzie">
+          <div>
+            <h4>Bruce McKenzie</h4>
+            <span>Founder & CEO, Huddle</span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="testimonial-card">
-      <p class="quote-text">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
-      <div class="profile">
-        <img src="images/profile-3.jpg" alt="Iva Boyd">
-        <div>
-          <h4>Iva Boyd</h4>
-          <span>Founder & CEO, Huddle</span>
+      
+      <div class="testimonial-card">
+        <p class="quote-text">Fylo has improved our team productivity by an order of magnitude. Since making the switch our team has become a well-oiled collaboration machine.</p>
+        <div class="profile">
+          <img src="images/profile-3.jpg" alt="Iva Boyd">
+          <div>
+            <h4>Iva Boyd</h4>
+            <span>Founder & CEO, Huddle</span>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="signin" class="cta-container container">
-    <div class="cta-box">
-      <h2>Get early access today</h2>
-      <p>It only takes a minute to sign up and our free starter tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
-      <form class="cta-form" onsubmit="event.preventDefault();">
-        <div class="input-group">
-          <input type="email" placeholder="email@example.com" required>
-          <span class="error-msg">Please enter a valid email address</span>
-        </div>
-        <button type="submit" class="btn btn-secondary">Get Started For Free</button>
-      </form>
-    </div>
-  </section>
+    <section id="signin" class="cta-container container" aria-labelledby="cta-heading">
+      <div class="cta-box">
+        <h2 id="cta-heading">Get early access today</h2>
+        <p>It only takes a minute to sign up and our free starter tier is extremely generous. If you have any questions, our support team would be happy to help you.</p>
+        <form class="cta-form" onsubmit="event.preventDefault();">
+          <div class="input-group">
+            <label for="email-input" class="sr-only">Email Address</label>
+            <input id="email-input" type="email" placeholder="email@example.com" required>
+            <span class="error-msg">Please enter a valid email address</span>
+          </div>
+          <button type="submit" class="btn btn-secondary">Get Started For Free</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
 
   <footer class="footer">
     <div class="footer-content container">
@@ -116,28 +130,28 @@
       </div>
       <div class="footer-grid">
         <div class="footer-col info-loc">
-          <i class="fas fa-map-marker-alt"></i>
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
           <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
         </div>
         <div class="footer-col info-contact">
-          <div><i class="fas fa-phone-alt"></i> +1-543-123-4567</div>
-          <div><i class="fas fa-envelope"></i> example@fylo.com</div>
+          <div><i class="fas fa-phone-alt" aria-hidden="true"></i> +1-543-123-4567</div>
+          <div><i class="fas fa-envelope" aria-hidden="true"></i> example@fylo.com</div>
         </div>
-        <div class="footer-col links">
+        <nav class="footer-col links" aria-label="Quick links">
           <a href="#">About Us</a>
           <a href="#">Jobs</a>
           <a href="#">Press</a>
           <a href="#">Blog</a>
-        </div>
-        <div class="footer-col links">
+        </nav>
+        <nav class="footer-col links" aria-label="Legal links">
           <a href="#">Contact Us</a>
           <a href="#">Terms</a>
           <a href="#">Privacy</a>
-        </div>
+        </nav>
         <div class="footer-col socials">
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-twitter"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Visit Fylo on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Visit Fylo on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Visit Fylo on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
         </div>
       </div>
     </div>
